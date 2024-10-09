@@ -67,6 +67,7 @@ Durant ces années le réal a continué d’enchaîné les victoires,mais ces an
             <th>Coupe Iberoamericana</th>
             <th>championnats regionaux</th>
             <th>Trophées Mancomunados</th>
+            <th>Trophée FIFA du Meilleur Club du XXe Siècle</th>
 
 
 
@@ -91,6 +92,7 @@ Durant ces années le réal a continué d’enchaîné les victoires,mais ces an
             <th>1</th>
             <th>18</th>
             <th>5</th>
+            <th>1</th>
             
             
 
@@ -121,12 +123,13 @@ Durant ces années le réal a continué d’enchaîné les victoires,mais ces an
             <td>1903/1904  1904/1905  1905/1906  1906/1907  1907/1908  1912/1913  1915/1916 1916/1917  1917/1918  1919/1920  1921/1922  1922/1923  
                 1923/1924  1925/1926 1926/1927  1928/1929  1929/1930  1930/1931</td>
             <td>1931/1932  1932/1933  1933/1934  1934/1935  1935/1936</td>
+            <td>11 décembre 2000</td>
        
         </tr>
     </tbody>
     <tfoot>
         <tr>
-            <td colspan="3">Pied de page du tableau</td>
+            <td colspan="14">src https://www.realmadrid.com/fr-FR/le-club/palmares/football</td>
         </tr>
     </tfoot>
 </table>
