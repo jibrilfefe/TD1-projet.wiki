@@ -29,16 +29,16 @@ De 1936 à 1939 le pays ce retrouve sous guerre civile ce qui vient suspendre to
 
 *1941-1950
 
-En 1943 , Santiago bernabeu est nommé président du réal, il était joueur et même capitaine de l'équipe dans les années 20, avant de rejoindre les équipes techniques jusqu’à devenir président. Il fait aussi construire un nouveau stade le Nuevo Estadio de Chamartín qui est encore à l'heure actuelle le stade du club, il sera renommé ensuite Santiago bernabeu en l'honneur du président.
+En 1943 , <a href="https://fr.wikipedia.org/wiki/Santiago_Bernab%C3%A9u/">Santiago bernabéu</a> est nommé président du réal, il était joueur et même capitaine de l'équipe dans les années 20, avant de rejoindre les équipes techniques jusqu’à devenir président. Il fait aussi construire un nouveau stade le Nuevo Estadio de Chamartín qui est encore à l'heure actuelle le stade du club, il sera renommé ensuite Santiago bernabeu en l'honneur du président.
 Cependant les années 40-50 sont très compliqué pour le club qui ne remporte pas un seul trophée, il obtient d'ailleurs durant la saison 1946-1947 le pire classement de son histoire en liga 11ème sur 14.
 
-<img src="https://github.com/user-attachments/assets/d8ca59a1-0721-4e86-b756-b5b7d85c0d57" width="5" height="5">
+<img src="https://github.com/user-attachments/assets/d8ca59a1-0721-4e86-b756-b5b7d85c0d57" alt= "Santiago Bernabeu" />
 
 *1950-1960
 
-Cette décennie à marqué le début de l'âge d'or du réal de Madrid , l'équipe du réal dirigé par le joueur argentin Alfredo Di Stefano à enchaîné les victoires et ce en gagnant 5 ligue des champions d'affilée. Et ce grâce à une nouvelle stratégie du club qui consistai à investir dans des brillants joueurs internationaux. Le réal devenus le club le plus couronné d’Europe fut proclamé 'rois des rois'.
+Cette décennie à marqué le début de l'âge d'or du réal de Madrid , l'équipe du réal dirigé par le joueur argentin <a href="https://fr.wikipedia.org/wiki/Alfredo_Di_St%C3%A9fano/">Alfredo Di Stéfano</a> à enchaîné les victoires et ce en gagnant 5 ligue des champions d'affilée. Et ce grâce à une nouvelle stratégie du club qui consistai à investir dans des brillants joueurs internationaux. Le réal devenus le club le plus couronné d’Europe fut proclamé 'rois des rois'.
 
-<img src="https://github.com/user-attachments/assets/b26013e0-f0b4-475d-a247-b93b34b50773" width="5" height="5">
+<img src="https://github.com/user-attachments/assets/b26013e0-f0b4-475d-a247-b93b34b50773" alt="Alfredo Di Stefano et ces ligue des champions" />
 
 *1960-1970
 
@@ -58,11 +58,17 @@ Cette décennie fut marqué encore une fois par de la réussite et ce grâce à 
 
 *2000-2010
 
-Ces années furent marquées par la politique des galactiques qui consisté à recruter des stars mondiales. Durant cette période l'équipe du réal de madrid était appelles Les Galactiques constitué de légendes tels que Luis Fugo, Zinedine Zidane , Ronaldo , Roberto Carlos , David Beckham . touts ces joueurs sont aujourd'hui devenu des idoles du football contemporain. cette équipe légendaire à remporté 3 Liga ainsi que 2 ligue des Champions.
+Ces années furent marquées par la politique des galactiques qui consisté à recruter des stars mondiales. Durant cette période l'équipe du réal de madrid était appelles Les Galactiques constitué de légendes tels que Luis Fugo, <a href="https://fr.wikipedia.org/wiki/Zin%C3%A9dine_Zidane">Zinédine Zidane</a> , Ronaldo , Roberto Carlos , David Beckham . touts ces joueurs sont aujourd'hui devenu des idoles du football contemporain. cette équipe légendaire à remporté 3 Liga ainsi que 2 ligue des Champions.
+
+<img src="https://github.com/user-attachments/assets/ebfff350-7716-4c6a-b300-e5f5c4788db4" alt="Zidane" >
+
 
 *2010-2020
 
-Cette décennie fut marqué par l'arrivé de nouveau génie tels que Cristiano Ronaldo , Karim Benzema , Gareth Bale et lucas Modric. La superstar Cristiano Ronaldo est devenu en quelque années la figure du réal de Madrid notamment en devenant meilleur buteur de l'histoire du club en remportant 6 ballon d'or et en brisant plusieurs record du monde. Il est aujourd'hui considéré par beaucoup de personne comme le meilleur joueur de football de l'histoire, il est aussi à l'heure d'aujourd'hui(2024) la personnalité la plus suivi sur les réseaux sociaux. Il est aussi connu pour sa grande rivalité avec Lionel Messi figure du fc Barcelone ce qui vient renforcer la rivalité des 2 clubs. Pendant ces années le Club à gagné 3 Liga ainsi que 4 ligue des champions dont 3 d'affilée.
+Cette décennie fut marqué par l'arrivé de nouveau génie tels que <a href="https://fr.wikipedia.org/wiki/Cristiano_Ronaldo">Cristiano Ronaldo</a> , Karim Benzema , Gareth Bale et lucas Modric. La superstar Cristiano Ronaldo est devenu en quelque années la figure du réal de Madrid notamment en devenant meilleur buteur de l'histoire du club en remportant 6 ballon d'or et en brisant plusieurs record du monde. Il est aujourd'hui considéré par beaucoup de personne comme le meilleur joueur de football de l'histoire, il est aussi à l'heure d'aujourd'hui(2024) la personnalité la plus suivi sur les réseaux sociaux. Il est aussi connu pour sa grande rivalité avec Lionel Messi figure du fc Barcelone ce qui vient renforcer la rivalité des 2 clubs. Pendant ces années le Club à gagné 3 Liga ainsi que 4 ligue des champions dont 3 d'affilée.
+
+<img src="https://github.com/user-attachments/assets/937f0314-38e1-4da6-8224-040f9f6a3da5" alt="cr7" >
+
 
 *2020-aujourd'hui 
 
@@ -154,7 +160,7 @@ Pour conclure, nous pouvons dire que le réal de Madrid est le club de football 
     </tbody>
     <tfoot>
         <tr>
-            <td colspan="14">src https://www.realmadrid.com/fr-FR/le-club/palmares/football</td>
+            <td colspan="14"><a href="https://www.realmadrid.com/fr-FR/le-club/palmares/football">Source</a></td>
         </tr>
     </tfoot>
 </table>
@@ -189,4 +195,5 @@ Pour conclure, nous pouvons dire que le réal de Madrid est le club de football 
 
 
 
-source [https://www.realmadrid.com/fr-FR/le-club/histoire/football]
+
+<a href="https://www.realmadrid.com/fr-FR/le-club/histoire/football/">Source</a>
