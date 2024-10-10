@@ -58,7 +58,7 @@ En 1982 il a dirigé l'équipe du Real deux saisons durant, qu'il a remodelée e
 - 1 Coupe d'Espagne
 - Trophée Pichichi (1953/54, 1955/56, 1956/57, 1957/58, 1958/59)
 ## Zidane
-![geyctqllgnr81](https://github.com/user-attachments/assets/22837577-5604-4310-99ab-ac10a1e0f6ee)
+[![geyctqllgnr81.jpg](https://i.postimg.cc/6Qsq6gbv/geyctqllgnr81.jpg)](https://postimg.cc/Xr84QHbj)
 Zinédine Zidane né le 23 juin 1972 à Marseille en France, est un génie. Zidane a marqué une époque du football mondial de par son élégance et ses qualités techniques. Doté d'un talent inné, le milieu de terrain français a tout gagné en club et en sélection. Un magicien qui a décidé de mettre un terme à sa carrière avec le Real Madrid après avoir remporté la Ligue des champions, en 2002.
  
 Zidane a grandit à Marseille, au sein d'une famille d'origine algérienne. Après avoir intégré les équipes inférieures du centre de formation de sa ville, il a rejoint le club de Cannes et la division 1, à l'âge de 17 ans. En 1992, à la suite de la relégation de son club, il a rejoint les Girondins de Bordeaux. C'est à cette période qu'il a commencé à gagné en notoriété.
