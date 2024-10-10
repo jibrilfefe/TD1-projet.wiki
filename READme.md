@@ -13,7 +13,7 @@
 - 36 Liga espagnole
 # Les légendes du club
 ## Cristiano Ronaldo
-![V4BDAJX6KVCWHLT67PFSPG4DJ4](https://github.com/user-attachments/assets/0582af28-c62c-4d2d-8c1b-8f1149dddc0f)
+[![10072018-ronaldo-juventus.jpg](https://i.postimg.cc/qvYrpKRD/10072018-ronaldo-juventus.jpg)](https://postimg.cc/RWcyRNww)
 
 Cristiano Dos Santos Aveiro, né le 5 février 1985 à Funcha au Portugal, fait partie des légendes du Real Madrid et sera pour toujours rappelé comme l’un des plus beaux emblèmes de son histoire. Il a été présenté au Santiago Bernabéu le 6 juillet à 2009, accompagné par Eusebio et Alfredo Di Stéfano. Dès lors, il ne s’est plus arrêté de marquer: 451 buts en 438 matchs officiels avec le Real Madrid (plus d’un par rencontre). De plus, il a trouvé le chemin des filets dans toutes les compétitions: 312 en Liga, 105 en Ligue des Champions, 22 en Coupe un Roi, 6 au Mondial des Clubs, 4 en Supercoupe d’Espagne et 2 en Supercoupe d’Europe.
 
@@ -32,7 +32,7 @@ Autrement dit, une époque dorée longue de neuf ans que Cristiano Ronaldo a mar
 ## Avec la sélection portugaise : 
 - 1 Euro 
 ## Di Stéfano
-![artfichier_790899_9397149_202207052516814](https://github.com/user-attachments/assets/7a3da003-5365-4333-8938-117aa688014a)
+[![artfichier-790899-9397149-202207052516814.jpg](https://i.postimg.cc/7PMqSbsb/artfichier-790899-9397149-202207052516814.jpg)](https://postimg.cc/bdrXhYjj)
 
 Alfredo Di Stéfano Laulhé né le 4 juillet 1926 à Buenos Aires en Argentine, attaquant, défenseur, il savait tout faire. Un leader hors et sur le terrain. Avec lui dans les rangs, le club à connu sa plus glorieuse époque. Jusqu'à présent, personne n'a réitéré leur exploit de gagner cinq Coupes d'Europe d'affilée. Di Stéfano a remporté le Ballon d'or à deux reprises (1957 et 1959) en jouant au sein d’une équipe de rêve. De plus, c'est le seul joueur du monde qui possède un Super Ballon d'Or. En 1989, il a reçu ce trophée, qui aujourd'hui peut être contemplé dans le Musée du Real Madrid.
  
@@ -48,7 +48,7 @@ En tant qu'entraîneur, Di Stéfano a ouvert la voie à toute une génération d
 
 Il a célébré sa première apparition sur le banc des Boca Juniors, avec qui il a remporté un Tournoi national et une Coupe d'Argentine. Il est par la suite revenu en Espagne pour entraîner l'équipe de Valence et remporter la Liga de 1971. Di Stéfano a également été à la tête d'équipes telles que le Sporting de Lisbonne, le Rayo Vallecano et Castellón, avant de revenir à Valence et conquérir la Coupe des coupes de 1980.
 
-En 1982 il a dirigé l'équipe du Real deux saisons durant, qu'il a remodelée et avec qui il a atteint à cinq reprises la seconde place du championnat. Di Stéfano a fait son grand retour sur le banc madrilène en 1990, afin de remplacer Toshack (enlazar ficha). Il est resté 5 mois en activité, une durée suffisante pour remporter une Supercoupe contre Barcelone. Il a ainsi marqué le club de son empreinte lui qui a été président d'honneur jusqu'à sa mort, le 7 juillet 2014.  
+En 1982 il a dirigé l'équipe du Real deux saisons durant, qu'il a remodelée et avec qui il a atteint à cinq reprises la seconde place du championnat. Di Stéfano a fait son grand retour sur le banc madrilène en 1990, afin de remplacer Toshack (enlazar ficha). Il est resté 5 mois en activité, une durée suffisante pour remporter une Supercoupe contre Barcelone. Il a ainsi marqué le club de son empreinte lui qui a été président d'honneur jusqu'à sa mort, le 7 juillet 2014. <ref>Site du Real Madrid [khttps://www.realmadrid.com/fr-FR]</ref> 
 # Palmarès
 - 5 Coupes d'Europe
 - 1 Coupe intercontinentale
@@ -58,7 +58,7 @@ En 1982 il a dirigé l'équipe du Real deux saisons durant, qu'il a remodelée e
 - 1 Coupe d'Espagne
 - Trophée Pichichi (1953/54, 1955/56, 1956/57, 1957/58, 1958/59)
 ## Zidane
-[![geyctqllgnr81.jpg](https://i.postimg.cc/6Qsq6gbv/geyctqllgnr81.jpg)](https://postimg.cc/Xr84QHbj)
+[![geyctqllgnr81.jpg](https://i.postimg.cc/bJ1pCvqC/geyctqllgnr81.jpg)](https://postimg.cc/XGNRX4Gd)
 Zinédine Zidane né le 23 juin 1972 à Marseille en France, est un génie. Zidane a marqué une époque du football mondial de par son élégance et ses qualités techniques. Doté d'un talent inné, le milieu de terrain français a tout gagné en club et en sélection. Un magicien qui a décidé de mettre un terme à sa carrière avec le Real Madrid après avoir remporté la Ligue des champions, en 2002.
  
 Zidane a grandit à Marseille, au sein d'une famille d'origine algérienne. Après avoir intégré les équipes inférieures du centre de formation de sa ville, il a rejoint le club de Cannes et la division 1, à l'âge de 17 ans. En 1992, à la suite de la relégation de son club, il a rejoint les Girondins de Bordeaux. C'est à cette période qu'il a commencé à gagné en notoriété.
@@ -83,3 +83,6 @@ Zizou a mis un terme a sa carrière après avoir disputé la finale du mondial d
 - 2 Supercoupe d'Europe
 - 2 Liga
 - 2 Supercoupe d'Espagne
+
+# References
+<references/>
