@@ -45,7 +45,7 @@ Dominant en Espagne et en Europe, le Real Madrid s'épanouissait autour de sa st
 
 En tant qu'entraîneur, il a été un mentor pour une génération de joueurs, tels que Butragueño, Sanchís, Martín Vázquez et Pardeza, qui ont marqué l'histoire du club. Il a débuté sa carrière d'entraîneur aux Boca Juniors, remportant un tournoi national et une Coupe d'Argentine, avant de revenir en Espagne pour entraîner Valence, où il a décroché la Liga en 1971. Il a également dirigé d'autres clubs, comme le Sporting de Lisbonne et le Rayo Vallecano.
 
-Di Stéfano a entraîné le Real Madrid pendant deux saisons dans les années 1980, le menant à cinq deuxièmes places en championnat. Il est revenu sur le banc madrilène en 1990, remportant une Supercoupe contre Barcelone avant de devenir président d'honneur jusqu'à sa mort, le 7 juillet 2014. <ref>Site du Real Madrid [khttps://www.realmadrid.com/fr-FR]</ref>
+Di Stéfano a entraîné le Real Madrid pendant deux saisons dans les années 1980, le menant à cinq deuxièmes places en championnat. Il est revenu sur le banc madrilène en 1990, remportant une Supercoupe contre Barcelone avant de devenir président d'honneur jusqu'à sa mort, le 7 juillet 2014.
 # Palmarès
 - 5 Coupes d'Europe
 - 1 Coupe intercontinentale
@@ -83,5 +83,3 @@ Zidane a mis fin à sa carrière après avoir joué la finale de la Coupe du Mon
 - 2 Liga
 - 2 Supercoupe d'Espagne
 
-# References
-<references/>
