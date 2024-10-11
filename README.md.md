@@ -56,15 +56,16 @@ Di Stéfano a entraîné le Real Madrid pendant deux saisons dans les années 19
 - Trophée Pichichi (1953/54, 1955/56, 1956/57, 1957/58, 1958/59)
 ## Zidane
 [![geyctqllgnr81.jpg](https://i.postimg.cc/bJ1pCvqC/geyctqllgnr81.jpg)](https://postimg.cc/XGNRX4Gd)
-Zinédine Zidane né le 23 juin 1972 à Marseille en France, est un génie. Zidane a marqué une époque du football mondial de par son élégance et ses qualités techniques. Doté d'un talent inné, le milieu de terrain français a tout gagné en club et en sélection. Un magicien qui a décidé de mettre un terme à sa carrière avec le Real Madrid après avoir remporté la Ligue des champions, en 2002.
- 
-Zidane a grandit à Marseille, au sein d'une famille d'origine algérienne. Après avoir intégré les équipes inférieures du centre de formation de sa ville, il a rejoint le club de Cannes et la division 1, à l'âge de 17 ans. En 1992, à la suite de la relégation de son club, il a rejoint les Girondins de Bordeaux. C'est à cette période qu'il a commencé à gagné en notoriété.
- 
-En 1996, après avoir disputé la finale de l'UEFA avec Bordeaux, et la Coupe d'Europe avec la France, il s'est engagé avec la Juventus. Son étape au club turinois, où il a gagné le Ballon d'Or en 1998, qu'il a parallèlement remporté ses plus grands succès avec l’équipe de France. Zidane a mené Les Bleus au sommet du monde, lors de la Coupe du Monde de 1998 et la Coupe d'Europe de 2000. Ces deux succès ont confirmé son rang de meilleur joueur de cette période et éveillé l'intérêt du Real Madrid. Le président Florentino Pérez l'a fait signer en juillet 2001.
- 
-« Je voulais gagner la Coupe d'Europe, et je voulais le faire avec le Real Madrid », a-t-il déclaré lors de sa présentation comme nouveau joueur du club. L'avenir allait lui donner raison. Un an plus tard, il a remporté la Ligue des champions, l'unique titre qui manquait à son palmarès, en inscrivant le but de la victoire face au Bayer Leverkusen. Zidane avait alors magistralement repris de volée un centre de Roberto Carlos. Du pur génie.
- 
-Zizou a mis un terme a sa carrière après avoir disputé la finale du mondial de 2006, en Allemagne. Le Real Madrid, avec lequel il a remporté six titres, a été son dernier club. Le génie français a toujours été lié au club, que ce soit en tant que conseiller spécial du président, adjoint de l'équipe première, entraîneur du Castilla et, dans l'actualité, entraîneur de l'équipe première. En 2017, il a remporté le Prix The Best de meilleur entraîneur de l'année. Du 11 mars 2019 à mai 2021, il a complété sa seconde étape sur le banc du Real Madrid.
+Zinédine Zidane né le 23 juin 1972 à Marseille en France, est un génie du football, reconnu pour son élégance et ses qualités techniques exceptionnelles. Doté d'un talent naturel, le milieu de terrain français a tout remporté, tant en club qu'en sélection. Il a choisi de mettre un terme à sa carrière au Real Madrid, après avoir gagné la Ligue des champions en 2002.
+
+Né à Marseille dans une famille d'origine algérienne, Zidane a débuté dans les équipes de jeunes de son club local avant de rejoindre Cannes à 17 ans. En 1992, après la relégation de son équipe, il s'est engagé avec les Girondins de Bordeaux, période durant laquelle il a commencé à se faire connaître.
+
+En 1996, après avoir atteint la finale de l'UEFA avec Bordeaux et remporté la Coupe d'Europe avec la France, il a signé à la Juventus. C'est là qu'il a remporté le Ballon d'Or en 1998, tout en connaissant ses plus grands succès avec l'équipe de France, notamment lors de la Coupe du Monde de 1998 et de la Coupe d'Europe de 2000. Ces victoires ont renforcé son statut de meilleur joueur de son époque, attirant l'attention du Real Madrid, qui l'a recruté en juillet 2001.
+
+« Je voulais gagner la Coupe d'Europe, et je voulais le faire avec le Real Madrid », a-t-il déclaré lors de sa présentation. Un an plus tard, il a réalisé son rêve en remportant la Ligue des champions, inscrivant le but décisif contre le Bayer Leverkusen d'une magnifique volée sur un centre de Roberto Carlos.
+
+Zidane a mis fin à sa carrière après avoir joué la finale de la Coupe du Monde 2006 en Allemagne. Le Real Madrid, avec lequel il a remporté six titres, a été son dernier club. Il est resté lié au club sous plusieurs casquettes, en tant que conseiller spécial, entraîneur adjoint, entraîneur du Castilla et, plus récemment, entraîneur de l'équipe première. En 2017, il a été couronné Prix The Best de meilleur entraîneur de l'année. Après un retour sur le banc du Real de mars 2019 à mai 2021, son influence sur le club demeure inestimable.
+
 # Palmarès
 ## En tant que joueur
 - 1 Coupe d'Europe
