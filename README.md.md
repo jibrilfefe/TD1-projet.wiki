@@ -55,7 +55,8 @@ Di Stéfano a entraîné le Real Madrid pendant deux saisons dans les années 19
 - 1 Coupe d'Espagne
 - Trophée Pichichi (1953/54, 1955/56, 1956/57, 1957/58, 1958/59)
 ## Zidane
-[![geyctqllgnr81.jpg](https://i.postimg.cc/bJ1pCvqC/geyctqllgnr81.jpg)](https://postimg.cc/XGNRX4Gd)
+[![geyctqllgnr81.jpg](https://i.postimg.cc/bJ1pCvqC/geyctqllgnr81.jpg)](https://postimg.cc/XGNRX4Gd) 
+
 Zinédine Zidane né le 23 juin 1972 à Marseille en France, est un génie du football, reconnu pour son élégance et ses qualités techniques exceptionnelles. Doté d'un talent naturel, le milieu de terrain français a tout remporté, tant en club qu'en sélection. Il a choisi de mettre un terme à sa carrière au Real Madrid, après avoir gagné la Ligue des champions en 2002.
 
 Né à Marseille dans une famille d'origine algérienne, Zidane a débuté dans les équipes de jeunes de son club local avant de rejoindre Cannes à 17 ans. En 1992, après la relégation de son équipe, il s'est engagé avec les Girondins de Bordeaux, période durant laquelle il a commencé à se faire connaître.
