@@ -1,6 +1,6 @@
-[![s-l400.jpg](https://i.postimg.cc/zffRcfDk/s-l400.jpg)](https://postimg.cc/K1dzKxMK) 
 
 # Le club de Légende
+[![s-l400.jpg](https://i.postimg.cc/zffRcfDk/s-l400.jpg)](https://postimg.cc/K1dzKxMK)
 ## Voici ici une petite présenatation du club le plus titré en Champions League ainsi qu'en liga espagnole
 
 ### *Le  Real de Madrid empile les buts comme il empile les déficits, ce qui me fait dire que le Real de Madrid domine la Liga espagnole et la Ligue des Champions de la dette et des épaules.*
