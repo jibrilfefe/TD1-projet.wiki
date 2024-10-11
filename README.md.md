@@ -15,12 +15,7 @@
 ## Cristiano Ronaldo
 [![10072018-ronaldo-juventus.jpg](https://i.postimg.cc/qvYrpKRD/10072018-ronaldo-juventus.jpg)](https://postimg.cc/RWcyRNww)
 
-Cristiano Dos Santos Aveiro, né le 5 février 1985 à Funcha au Portugal, fait partie des légendes du Real Madrid et sera pour toujours rappelé comme l’un des plus beaux emblèmes de son histoire. Il a été présenté au Santiago Bernabéu le 6 juillet à 2009, accompagné par Eusebio et Alfredo Di Stéfano. Dès lors, il ne s’est plus arrêté de marquer: 451 buts en 438 matchs officiels avec le Real Madrid (plus d’un par rencontre). De plus, il a trouvé le chemin des filets dans toutes les compétitions: 312 en Liga, 105 en Ligue des Champions, 22 en Coupe un Roi, 6 au Mondial des Clubs, 4 en Supercoupe d’Espagne et 2 en Supercoupe d’Europe.
-
-C’est bien simple, personne n’a fait mieux dans l’histoire du club que Cristiano, dont le palmarès en blanc est tout aussi incroyable: 4 Ligues des Champions, 3 Mondiaux des Clubs, 3 Supercoupes d’Europe, 2 Liga, 2 Coupes du Roi et 2 Supercoupes d’Espagne. Il faut en plus ajouter 4 Ballons d’Or, 3 Souliers d’Or, 2 prix The Best, 3 prix de meilleur joueur d’Europe de l’UEFA et 3 trophées de Pichichi.
-
-Une époque dorée
-Autrement dit, une époque dorée longue de neuf ans que Cristiano Ronaldo a marqué de son emprunte avec des records à la pelle: meilleur buteur de l’histoire du club, meilleur buteur de l’histoire de Coupe d’Europe (105 réalisations avec le Real Madrid), meilleur buteur madridista en Liga (312), le plus grand nombre de matchs à trois buts ou plus dans l’histoire de la Liga (34) et plus grand nombre de buts avec le Real Madrid en une saison (61). 
+Cristiano Dos Santos Aveiro, né le 5 février 1985 à Funcha au Portugal, il fait partie des meilleures légendes du Real Madrid, suite à sa signature il a fait sa présentation à son nouveau club au stade du Santiago Bernabéu le 6 juillet 2009 accompagné de la légende portuguaise Eusebio ainsi qu'une des légendes du Real Madrid Alfredo Di Stéfano. Depuis son tout premier match avec le Real Madrid, Cristiano Ronaldo ne s'est plus arrêté de marquer des buts, avec ses 451 buts en 438 matchs officiels, ce qui fait plus d'un but pas rencontre ce qui est pratiquement inhumain. En plus de cela parmi toutes les compétitions jouées 312 ont été marqué en Liga, 105 en Ligue des Champions, 22 en Coupe du Roi, 6 au Mondial des Clubs, 4 en Supercoupe d'Espagne
 # Palmarès 
 ## Avec le Real Madrid : 
 - 4 Ligue des Champions
