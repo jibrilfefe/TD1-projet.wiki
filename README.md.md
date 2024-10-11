@@ -83,3 +83,6 @@ Zidane a mis fin à sa carrière après avoir joué la finale de la Coupe du Mon
 - 2 Liga
 - 2 Supercoupe d'Espagne
 
+------------------------
+
+[Références](https://www.realmadrid.com/fr-FR/le-club/histoire/legendes-football)
